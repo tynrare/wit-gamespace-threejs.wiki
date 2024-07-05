@@ -1,0 +1,1 @@
+tynbox.netlify.app
